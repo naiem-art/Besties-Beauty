@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You Are Special 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+  <h1 class="pink">Hey Beautiful</h1>
+  <p>Do You Even Know How Cute You Are?</p>
+  <button onclick="goToPage(2)">Open My Heart ❤</button>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+  <div class="card">
+    <h3>Measuring your Cuteness…</h3>
+    <h1 id="percent">0%</h1>
+    <div class="progress">
+      <div class="bar" id="bar"></div>
+    </div>
+    <p id="status">Calculating Cuteness…</p>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+  <div class="heart">💗</div>
+  <h2>Just for you</h2>
+  <p>Tap each one to reveal</p>
+
+  <div class="reveal" onclick="reveal(this)">
+    ❤️
+    <span>You Are So Adorable</span>
+  </div>
+  <div class="reveal" onclick="reveal(this)">
+    ❤️
+    <span>You Have The Sweetest Vibe</span>
+  </div>
+  <div class="reveal" onclick="reveal(this)">
+    ❤️
+    <span>You Make Things Feel Lighter</span>
+  </div>
+  <div class="reveal" onclick="reveal(this)">
+    ❤️
+    <span>You Are Naturally Charming</span>
+  </div>
+
+  <button onclick="goToPage(4)">See more →</button>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+  <h2>A little note for you</h2>
+
+  <div class="letter" onclick="openLetter()">
+    <p id="letterText">💌 Tap to open</p>
+  </div>
+
+  <button id="moreBtn" onclick="goToPage(5)">One more thing →</button>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+  <div class="cat">🐱💋</div>
+  <h2>You’ll Always Be Special To Me</h2>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
